@@ -6,6 +6,12 @@ Every Added or Changed line has a **Try it:** line.
 ## [Unreleased]
 
 ### Changed
+- The README now presents Career Copilot as a personal project and work
+  sample (B-066). It opens with where to start reading the code. The
+  demo server address, the deploy button and the line inviting
+  investment are gone. The server itself hasn't changed.
+  **Try it:** open the repository's front page on GitHub: under the
+  introduction it should say "A personal project and work sample".
 - The try-it page and setup guides now put Muse first, marked
   "Recommended: tested most", since that's where Career Copilot has
   been tried the most. Claude, ChatGPT and code editors are still

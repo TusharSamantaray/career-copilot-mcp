@@ -3,6 +3,21 @@
 What the owner asked, what was done, and how to check it.
 Newest first. Never include secrets or personal details.
 
+### 2026-12-29 | v0.3.0-dev
+**Asked:** Protect the repository with GitHub rulesets, and keep it
+public as a work sample.
+**Did:** README opens as a personal project with links into the code; the
+demo server steps, deploy button and investment line are removed. The
+self-improvement section now says it's switched off. A ruleset for `main`
+was prepared as a file for the owner to import in GitHub.
+**Files:** `README.md`, `CHANGELOG.md`, `docs/BACKLOG.md`.
+**Tests:** 10 suites, validation and simulation pass, 0 failed. The
+Postgres suite runs on GitHub.
+**Try it:** read the front page of the repository on GitHub.
+**Open:** LICENSE still has a line inviting investment; license text
+changes only with the owner's OK. Other docs still describe hosting and
+inviting people.
+
 ### 2026-11-14 | v0.3.0-dev
 **Asked:** Make Muse the preferred assistant; it's where the owner
 tested most.

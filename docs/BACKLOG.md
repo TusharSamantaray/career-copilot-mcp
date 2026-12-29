@@ -12,10 +12,6 @@
 - B-062 [P2, owner] Agency lane for introductions: an agency holds the
   candidate's identity until the offer, and the company sees only the
   persona. Confirm it stays in scope. From: GitHub #16 open question.
-- B-066 [P1, owner] LICENSE says the source "is published so people can
-  read, review and evaluate it", but the repository is private. Reword
-  the license, or make the repo public? License text only changes with
-  the owner's OK. From: docs audit 2026-11-09.
 - B-067 [P1, owner] Share with friends: one link to join, feedback and
   issue reports the owner can actually read with a handful of testers
   (today counts show only once 5 people report the same thing). From:
@@ -40,6 +36,9 @@
   TERMS_VERSION, so it waits for the next privacy change. From: B-070.
 
 ## Done
+- B-066 The license describes public code but the repository was private.
+  Owner's decision 2026-12-29: it stays public as a work sample. README
+  updated to match; license text unchanged.
 - B-080 Hiring-post drill as one flow (GitHub #36): outreach_from_post
   reads the post, judges fit, researches the company, gathers
   one-pager material and drafts a reply from a confirmed fact, then
