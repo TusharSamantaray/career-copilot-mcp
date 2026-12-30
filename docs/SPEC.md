@@ -3,8 +3,7 @@
 Condensed from the owner's "Career Copilot: Product Spec v2" document,
 with what's built marked against each part. When the full document is
 added to the repo, it replaces the summary sections here; keep the status
-tables. Spec v1 (with the cost model) is in
-[archive/SPEC-v1.md](archive/SPEC-v1.md). Where it goes next:
+tables. Where it goes next:
 [BLUEPRINT.md](BLUEPRINT.md).
 
 ## 1. The soul

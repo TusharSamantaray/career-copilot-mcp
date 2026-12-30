@@ -38,6 +38,7 @@ What each check means, and what to do when one is red:
 1. **No personal data.** No real names, employers, money figures, visa or
    health details, in code, tests or examples. Use made-up names like Acme
    or Globex. `tests/test_knowledge.py` checks for this.
+   Issues and pull requests are public too: keep them about the software.
 2. **No passwords and no logins.** Career Copilot never signs in to
    anything for the user. Mail, calendar and bank data come from the
    user's own connectors, through their AI assistant.

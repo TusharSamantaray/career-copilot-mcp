@@ -6,6 +6,25 @@ then gives you one small step at a time: finding a direction, building a
 truthful resume, tracking applications, preparing for interviews, and
 keeping an eye on money and deadlines.
 
+> **A personal project and work sample by Tushar Samantaray.** I built it
+> to learn, and I share the code so people can read it. It isn't a product
+> or a service.
+
+**If you're here to read the code**, start with these:
+
+- [Architecture](docs/ARCHITECTURE.md): how the parts fit together.
+- [Testing, problems and fixes](docs/ENGINEERING.md): what broke, why,
+  and the test that now guards it.
+- [`app.py`](app.py): the 109 tools and sign-in.
+  [`copilot/store.py`](copilot/store.py): per-person storage and
+  encryption. [`copilot/conduct.py`](copilot/conduct.py): the rules that
+  check a draft before anyone relies on it.
+- [validation/](validation/README.md) and
+  [simulation/](simulation/README.md): each improvement measured, and
+  whole journeys run end to end, with made-up people only.
+
+What it does:
+
 - Works in Claude (web, desktop, phone), ChatGPT, Muse, Claude Code,
   Cursor, VS Code and other assistants that support MCP connectors.
 - No forms to fill in. Your profile builds from the conversation.
@@ -15,38 +34,7 @@ keeping an eye on money and deadlines.
 
 ---
 
-## 1. Start in two minutes
-
-Pick the way that fits you.
-
-### A. Use it in claude.ai, ChatGPT or on your phone
-
-1. Open the try-it page, https://career-copilot-cg2k.onrender.com/ ,
-   which has a copy button and these steps. Or copy the connector
-   address here:
-   ```
-   https://career-copilot-cg2k.onrender.com/mcp
-   ```
-   This is the demo server. It's invite-only, so ask the owner to add your
-   GitHub username, or host your own copy (option C).
-2. Add it to your assistant:
-   - **Muse (recommended, tested most):** add a custom connector with
-     the address.
-   - **claude.ai:** Settings → Connectors → **Add custom connector**. Name
-     it `Career Copilot`, paste the address and leave the OAuth fields
-     empty.
-   - **ChatGPT:** Settings → Apps & Connectors → Advanced → **Developer
-     mode** → Create. Paste the address and choose **OAuth**.
-3. Click **Connect**. A Career Copilot page asks "Connect Career
-   Copilot?": click **Allow and sign in with GitHub**, then approve on
-   GitHub. That keeps your data private to you. Career Copilot never sees
-   your password. The free server sleeps when idle, so the first connect
-   can take up to a minute; if it gives up, click **Connect** again.
-4. Open a new chat and say **"get started"**.
-
-Connectors you add on claude.ai also work in the Claude phone app.
-
-### B. Run it on your own computer (private, free)
+## 1. Run it on your own computer
 
 Install [uv](https://docs.astral.sh/uv/), then run this one line for
 Claude Code:
@@ -56,20 +44,9 @@ claude mcp add --scope user career-copilot -- uvx --from git+https://github.com/
 ```
 
 Nothing to clone and no sign-in. Your data stays in `~/CareerCopilot/` on
-your computer. While the repository is private, this works only for people
-the owner has given read access on GitHub; everyone else uses option A. For Claude Desktop, Cursor, VS Code and others, see
+your computer. Then open a new chat and say **"get started"**. For Claude
+Desktop, Cursor, VS Code and others, see
 [docs/CONNECT.md](docs/CONNECT.md).
-
-### C. Host your own copy for free
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/TusharSamantaray/career-copilot-mcp)
-
-Render builds it and gives you an `https://….onrender.com` address.
-While the repository is private, only people with read access can deploy
-it, and hosting it for others needs the owner's written permission
-([LICENSE](LICENSE)). Then
-add a GitHub sign-in app (5 minutes, once) so your address is safe to
-share. Step by step: [docs/SETUP.md](docs/SETUP.md#6-free-demo-hosting-render).
 
 ## 2. Your first chat
 
@@ -339,9 +316,10 @@ connect to `http://localhost:8080/mcp` with that key.
 
 ### It improves itself, safely
 
-A weekly GitHub Action reads anonymous signals (tool errors, missing
-roles, ratings) and edits only `copilot/knowledge/`. Changes that pass
-every test merge on their own. Anything else waits for a human review.
+A weekly GitHub Action is built to read anonymous signals (tool errors,
+missing roles, ratings) and edit only `copilot/knowledge/`. Changes that
+pass every test can merge on their own; anything else waits for a human
+review. It's switched off unless its keys are set, and they aren't today.
 The ground rules sit outside that folder on purpose.
 
 ### More docs
@@ -351,12 +329,11 @@ The ground rules sit outside that folder on purpose.
 [Blueprint](docs/BLUEPRINT.md) · [Architecture](docs/ARCHITECTURE.md) ·
 [Testing, problems and fixes](docs/ENGINEERING.md) ·
 [Backlog](docs/BACKLOG.md) · [Changelog](CHANGELOG.md) ·
-[Why we built it](docs/WHY.md) · [All docs](docs/README.md)
+[Why I built it](docs/WHY.md) · [All docs](docs/README.md)
 
 ## License
 
-Copyright © 2026 Tushar Samantaray. All rights reserved. The repository
-is private for now; people given access can read and check it, and run it
-for their own personal use. Hosting it for others, selling it or redistributing it needs
-written permission ([LICENSE](LICENSE)). For licensing, partnership or
-investment, reach out through [GitHub](https://github.com/TusharSamantaray).
+Copyright © 2026 Tushar Samantaray. All rights reserved. The code is
+public so people can read, review and evaluate it, and run it on their own
+computer for personal, non-commercial use. It isn't open source: the full
+terms are in [LICENSE](LICENSE).

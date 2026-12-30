@@ -72,6 +72,21 @@ items to Done.
   them. Changing them, or `docs/PRIVACY.md` and `docs/TERMS.md`, needs
   the owner's OK and a new `TERMS_VERSION`.
 
+### What goes in public text
+
+This repository is public. Issues, pull requests, comments, commit
+messages, docs and the changelog describe the software: what it does, how
+it's built, what broke and how it was fixed. Never put these in them:
+
+- anyone's personal situation, job search, contacts, or the companies and
+  people they're talking to;
+- plans for pricing, revenue, investors, launches or finding users;
+- links to private pages, or notes about unrelated projects.
+
+Use made-up people and companies (Acme, Globex) in every example. Before
+posting, re-read the text as a stranger would. If something slips in, edit
+it and also delete the old version from GitHub's edit history.
+
 ### End of every session, tell the owner three things
 
 1. What changed, in two lines.
