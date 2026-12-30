@@ -2,7 +2,7 @@
 
 Career Copilot has no app of its own; it lives inside the user's AI
 assistant. Figma is still where we design three things:
-1. the **marketing site**;
+1. the **home page**;
 2. the **companion web view**, a lightweight dashboard (daily step,
    pipeline, money) for people who want to see everything at a glance;
 3. the **cards** assistants can render.
@@ -28,7 +28,7 @@ Then `/mcp` → **figma** → Authenticate, and start a new session.
 | Pipeline board | Applied → assessment → interviewing → offer columns, with due chips | `application_log`, `nudges_due` |
 | Interview prep | Story bank with theme coverage, question bank | `story_add`, `story_match` |
 | Money | Runway gauge, accessible vs locked bars, goal progress | `finance_dashboard`, `goals_review` |
-| Landing page | Hero, "one small step a day", how it works, pricing | Marketing |
+| Landing page | Hero, "one small step a day", how it works | `copilot/welcome.html` |
 
 **Design principles:**
 - Calm colours and lots of white space.

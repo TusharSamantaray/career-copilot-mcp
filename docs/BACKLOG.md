@@ -1,21 +1,13 @@
 # Backlog
 
 ## Open
-- B-010 [P2] Lawyer review of docs/PRIVACY.md and docs/TERMS.md before
-  paid users. From: ground rules work.
+- B-010 [P2] Lawyer review of docs/PRIVACY.md and docs/TERMS.md. From: ground rules work.
 - B-012 [P2] Delete the old prototype server.py from the project
   folder (it's untracked). From: repo setup.
 - B-050 [P1, owner] Turn on `CAREER_COPILOT_INSIGHTS_STORE=database` in
   Render so anonymous counts survive restarts? If yes, the privacy notice
   gets a line saying Neon also holds them (new TERMS_VERSION). From:
   B-049.
-- B-062 [P2, owner] Agency lane for introductions: an agency holds the
-  candidate's identity until the offer, and the company sees only the
-  persona. Confirm it stays in scope. From: GitHub #16 open question.
-- B-067 [P1, owner] Share with friends: one link to join, feedback and
-  issue reports the owner can actually read with a handful of testers
-  (today counts show only once 5 people report the same thing). From:
-  owner, 2026-11-09.
 - B-072 [P1] Move to FastMCP 3 (3.2.0+) to clear its two published
   holes. Neither reaches us today (we don't use its OAuth proxy or its
   Windows install command), so the Security check ignores them until
@@ -36,6 +28,9 @@
   TERMS_VERSION, so it waits for the next privacy change. From: B-070.
 
 ## Done
+- B-083 Docs and issues tidied to describe only the software; rule added
+  to CLAUDE.md and CONTRIBUTING.md. B-062 and B-067 dropped as out of
+  scope. From: owner, 2026-12-29.
 - B-066 The license describes public code but the repository was private.
   Owner's decision 2026-12-29: it stays public as a work sample. README
   updated to match; license text unchanged.

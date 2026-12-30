@@ -9,12 +9,12 @@ The values are in Render → career-copilot → Environment.
 |---|---|
 | Code | https://github.com/TusharSamantaray/career-copilot-mcp (pushes to `main` deploy on their own) |
 | Hosted server | https://career-copilot-cg2k.onrender.com, Render free plan |
-| Try-it page (share this link) | https://career-copilot-cg2k.onrender.com/ : the address to copy, setup for Claude and ChatGPT, what to say first, privacy and terms |
+| Home page | https://career-copilot-cg2k.onrender.com/ : the address to copy, setup for Claude and ChatGPT, what to say first, privacy and terms |
 | Connector address | `https://career-copilot-cg2k.onrender.com/mcp` |
 | Sign-in | GitHub OAuth app "Career Copilot", callback `/auth/callback` |
 | Health check | https://career-copilot-cg2k.onrender.com/health |
 | Keep-awake | GitHub Action `keep-awake.yml` (repo variable `HEALTH_URL`, also the abuse alarm), plus a free uptime pinger: see "Keep it awake" |
-| Local copy (Claude Code) | The uvx one-liner in [CONNECT.md](CONNECT.md), data in `~/CareerCopilot/`. Works only for people with read access while the repo is private |
+| Local copy (Claude Code) | The uvx one-liner in [CONNECT.md](CONNECT.md), data in `~/CareerCopilot/`. |
 | Local test with made-up people | `uv run simulation/run.py --serve`, see [simulation/README.md](../simulation/README.md) |
 
 ## Settings in Render (names only)
@@ -35,15 +35,8 @@ The values are in Render → career-copilot → Environment.
 
 ## Everyday tasks
 
-- **Invite a friend:** add their GitHub username to
-  `CAREER_COPILOT_ALLOWED_GITHUB_USERS`, save, and send them the
-  connector address and [CONNECT.md](CONNECT.md).
-- **Let a recruiter in:** exactly the same as inviting a friend: no
-  separate site or account type. They connect the same address in their
-  own AI assistant and say "I'm hiring" (the `find_candidates` starter).
-  They see published anonymous personas only, never anyone's name,
-  contacts or salary. Send them the recruiter message below.
-- **Remove someone:** take their username out and save.
+- **Change who can sign in:** edit `CAREER_COPILOT_ALLOWED_GITHUB_USERS`
+  and save.
 - **Connect a new app:** add a custom connector with the plain address
   and sign in with GitHub. Leave the OAuth fields empty in claude.ai.
 - **Asked to reconnect?** It shouldn't happen after restarts any more.
@@ -82,18 +75,6 @@ once, your account):
 Keep the GitHub Action anyway: it carries the abuse alarm and the
 trial-capacity alarm. Everything stays on free plans: no card, no
 upgrade. A cold start of up to a minute is the price of free.
-
-## Open sign-in to everyone (GitHub #25)
-
-Fair-use limits and the abuse alarm are in place, so this is now a
-settings change, done when you choose:
-
-1. Render → Environment: delete `CAREER_COPILOT_ALLOWED_GITHUB_USERS`,
-   save (it restarts).
-2. `/health` should say `"invite_only": false`.
-3. Ask someone you never added to connect. It should just work.
-4. In the tester message below, drop "It's invite-only, and I've added
-   your GitHub username." To go back, add the setting again.
 
 ## Fair use and the abuse alarm
 
@@ -149,56 +130,6 @@ emails you) when the day is full. Render → Logs, search `trial full`.
 If you see it often: raise a limit only while Neon's dashboard (Usage)
 shows room. Counts reset at midnight UTC and on a restart.
 
-## Message to send a tester
-
-Add their GitHub username to the invite list first, then send this.
-It says exactly what happens, so a careful assistant can check it before
-connecting.
-
-> Hi! I'd love your help testing Career Copilot, a career coach that
-> plugs into your AI assistant (Claude, ChatGPT and others).
->
-> 1. Open https://career-copilot-cg2k.onrender.com/ and follow the
->    three steps there (copy the address, add it to your assistant, say
->    one sentence). The connector address is
->    `https://career-copilot-cg2k.onrender.com/mcp`.
-> 2. When you connect, click **Allow and sign in with GitHub**. It
->    only reads your public GitHub profile (username and id), to keep
->    your data separate from everyone else's. No API key, no password.
->    It's invite-only, and I've added your GitHub username.
-> 3. Say "Show me the ground rules", then "I don't know what I want".
->
-> Want to check it first? `https://career-copilot-cg2k.onrender.com/health`
-> shows the version, the sign-in method (`github-oauth`), and whether
-> it's invite-only. The privacy notice and terms are at `/privacy` and
-> `/terms` on the same server. The source code is private for now; ask
-> me if you'd like read access. The free server
-> sleeps when idle, so the first connect can take up to a minute.
->
-> If something breaks, tell me what you said and what you saw.
-
-## Message to send a recruiter
-
-Add their GitHub username to the invite list first.
-
-> Hi! Career Copilot lets you find candidates by their verified work,
-> not their resume. People choose to publish an anonymous persona:
-> skills, and the work that proves them. No names, contacts or salary.
->
-> 1. In your AI assistant, add a custom connector with this address:
->    `https://career-copilot-cg2k.onrender.com/mcp`, and sign in with
->    GitHub (public profile only; it's invite-only and you're on it).
-> 2. Say "I'm hiring", paste a job posting, and say what the role must
->    have. You'll get up to 5 anonymous personas, each with proof lines.
-> 3. Ask one a question, like "What have they built with Kafka?".
->    Answers come only from their verified work.
->
-> Nobody is contacted automatically, and a persona can't tell you who
-> they are.
-
-If you make the repository public, swap the source line in the tester
-message for its link.
-
 ## Working with Claude on it
 
 - Open the project folder in VS Code with Claude Code. It reads
@@ -214,7 +145,6 @@ message for its link.
 
 - Without `DATABASE_URL`, the free plan wipes data on every restart or
   deploy. With it (Neon free), data stays.
-- Privacy notice and terms are plain-English drafts. Have a lawyer review
-  them before taking paying users (B-010).
+- Privacy notice and terms are plain-English drafts (B-010).
 - The old `server.py` prototype is still in your local folder, outside
   git. Delete it when convenient (B-012).

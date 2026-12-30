@@ -31,9 +31,8 @@ Copilot gives any AI assistant those three things.
 
 ## The story behind it
 
-Career Copilot started with an unexpected layoff. The founder was a
-software engineer with a deadline, a long list of things to do, and no idea
-where to start.
+Career Copilot started as a personal tool. A job search is a long list of
+things to do, often with no obvious place to start.
 
 The first instinct was to build systems for everything:
 - a finance dashboard;
@@ -41,11 +40,8 @@ The first instinct was to build systems for everything:
 - a story bank for interviews;
 - study plans for system design and coding.
 
-They all helped. But what actually changed the outcome was simpler: on
-the days with no energy at all, still doing **one** thing. Most days
-involved rest, cooking, friends and very little "work". Yet the
-applications went out, the interviews got booked, and the tracker kept
-moving.
+They all helped. But the idea that mattered most was simpler: on the days
+with no energy at all, still do **one** thing.
 
 The systems were the scaffolding; the daily small step was the engine. Career
 Copilot packages both, so that someone who feels lost can get that same
@@ -68,9 +64,8 @@ scaffolding in one connection, plus a companion that asks each day:
 5. **Think bigger for people than they do for themselves.** If a
    different role or a different city would help someone grow, say so
    kindly and let them decide.
-6. **Cheap to run, so it can be cheap to use.** No LLM bill on our side:
-   the user's assistant does the talking. Hosting runs from $0 to $49 a
-   month.
+6. **Light to run.** The server makes no AI model calls: the user's
+   assistant does the talking.
 
 ## Who it's for
 

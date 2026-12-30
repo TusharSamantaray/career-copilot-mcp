@@ -8,10 +8,15 @@ Every Added or Changed line has a **Try it:** line.
 ### Changed
 - The README now presents Career Copilot as a personal project and work
   sample (B-066). It opens with where to start reading the code. The
-  demo server address, the deploy button and the line inviting
-  investment are gone. The server itself hasn't changed.
+  demo server address and the deploy button are gone. The server itself
+  hasn't changed.
   **Try it:** open the repository's front page on GitHub: under the
   introduction it should say "A personal project and work sample".
+- The docs are now only about the software (B-083): hosting guides are
+  shorter, the old version 1 spec is gone, and `CLAUDE.md` has a short
+  rule on what belongs in public text.
+  **Try it:** open `CLAUDE.md` on GitHub and find "What goes in public
+  text".
 - The try-it page and setup guides now put Muse first, marked
   "Recommended: tested most", since that's where Career Copilot has
   been tried the most. Claude, ChatGPT and code editors are still
@@ -577,7 +582,7 @@ Every Added or Changed line has a **Try it:** line.
   resumes. Career Copilot should ask which number is right.
 - An owner's runbook: what's live, which settings do what, how to invite
   or remove people, and how to work on it with Claude.
-  **Try it:** open `docs/OWNER.md` and follow "Invite a friend".
+  **Try it:** open `docs/OWNER.md` and read "Everyday tasks".
 - The project page now starts with how to use it: connect in two minutes
   (hosted with GitHub sign-in, on your own computer, or your own free
   copy), then what your first chat looks like and what to ask. Technical
